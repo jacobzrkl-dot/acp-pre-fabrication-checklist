@@ -10,6 +10,7 @@ It is intended to help a buyer, fabricator, installer and façade designer agree
 - Use [`site-handover-checklist.md`](site-handover-checklist.md) when the packs move from delivery inspection into site storage.
 - Use [`first-panel-review-checklist.md`](first-panel-review-checklist.md) after the first ACP panel or first small review area is installed.
 - Use [`finish-control-record.md`](finish-control-record.md) to keep the approved physical finish sample connected to the order, batch, drawing revision and first installed condition.
+- Use [`technical-submittal-traceability-record.md`](technical-submittal-traceability-record.md) to connect the selected panel, physical sample, evidence list, current drawings and fabrication release.
 - Use [`fabrication-flow.svg`](fabrication-flow.svg) in a project discussion or training handout.
 - Confirm every item against the approved drawing revision and the selected panel system.
 - Make and inspect a trial fold from the actual panel batch before releasing production.
@@ -35,6 +36,10 @@ The companion handover checklist covers a later, distinct stage: preserving pack
 The finish-control record covers a parallel evidence chain for decorative appearance decisions. Its full explanatory guide is available at:
 
 https://www.zjjxacp.com/acp-panel-finish-approval-checklist-for-project-teams/
+
+The technical-submittal traceability record covers the earlier approval-to-release stage. Its supporting explanation is available at:
+
+https://www.zjjxacp.com/acp-panel-technical-submittal-checklist/
 
 ## Licence
 
