@@ -1,0 +1,115 @@
+from __future__ import annotations
+
+import csv
+import re
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+CORE_FIELDS = {
+    "record_id",
+    "project_area",
+    "stage",
+    "current_revision",
+    "panel_identity",
+    "finish_reference",
+    "stage_status",
+    "evidence_location",
+    "open_item",
+    "owner",
+    "due_date",
+    "next_action",
+}
+
+ADAPTERS = (
+    "technical-submittal-traceability-record.md",
+    "checklist.md",
+    "finish-control-record.md",
+    "site-handover-checklist.md",
+    "first-panel-review-checklist.md",
+)
+
+MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+
+
+def fail(message: str) -> None:
+    print(f"ERROR: {message}")
+    raise SystemExit(1)
+
+
+def read(relative_path: str) -> str:
+    path = ROOT / relative_path
+    if not path.is_file():
+        fail(f"missing required file: {relative_path}")
+    return path.read_text(encoding="utf-8")
+
+
+def validate_core_interface() -> None:
+    core = read("project-evidence-chain.md")
+    missing = sorted(field for field in CORE_FIELDS if f"`{field}`" not in core)
+    if missing:
+        fail("core Interface is missing field IDs: " + ", ".join(missing))
+
+
+def validate_adapters() -> None:
+    for adapter in ADAPTERS:
+        content = read(adapter)
+        if "## Evidence-chain handoff" not in content:
+            fail(f"{adapter} is missing its Evidence-chain handoff section")
+        if "(project-evidence-chain.md)" not in content:
+            fail(f"{adapter} does not link to the core Interface")
+        if "**Receives:**" not in content or "**Preserves:**" not in content or "**Produces:**" not in content:
+            fail(f"{adapter} does not declare the Adapter handoff")
+
+
+def validate_csv_adapter() -> None:
+    csv_path = ROOT / "project-evidence-chain-template.csv"
+    if not csv_path.is_file():
+        fail("missing CSV Adapter")
+    with csv_path.open(encoding="utf-8", newline="") as handle:
+        reader = csv.reader(handle)
+        header = next(reader, [])
+    missing = sorted(CORE_FIELDS - set(header))
+    if missing:
+        fail("CSV Adapter is missing fields: " + ", ".join(missing))
+
+
+def validate_readme() -> None:
+    readme = read("README.md")
+    required_links = (
+        "(project-evidence-chain.md)",
+        "(project-evidence-chain-template.csv)",
+    )
+    for link in required_links:
+        if link not in readme:
+            fail(f"README is missing the toolkit entry {link}")
+
+
+def validate_relative_markdown_links() -> None:
+    for markdown_path in ROOT.glob("*.md"):
+        content = markdown_path.read_text(encoding="utf-8")
+        for target in MARKDOWN_LINK.findall(content):
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            relative_target = target.split("#", 1)[0]
+            if not relative_target:
+                continue
+            resolved = (markdown_path.parent / relative_target).resolve()
+            if not resolved.is_file():
+                fail(f"{markdown_path.name} links to missing file: {target}")
+
+
+def main() -> int:
+    validate_core_interface()
+    validate_adapters()
+    validate_csv_adapter()
+    validate_readme()
+    validate_relative_markdown_links()
+    print(f"OK: validated {len(ADAPTERS)} Stage Record Adapters and the CSV Adapter")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

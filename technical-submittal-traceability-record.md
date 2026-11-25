@@ -4,6 +4,16 @@ Use this record to keep an aluminium composite panel (ACP) selection connected t
 
 The project team remains responsible for confirming the applicable drawings, specifications, reports, local requirements and system-specific instructions. A completed record does not approve structural design, fire performance, fixing design, weather performance or installation quality.
 
+## Evidence-chain handoff
+
+This is the submission Adapter for the shared [ACP project evidence chain](project-evidence-chain.md).
+
+**Receives:** The project area, specification or schedule reference, submitted Panel Identity, drawings, physical sample and supporting evidence list.
+
+**Preserves:** Every source reference and applicability question as submitted; a review disposition must not broaden the stated scope of a document.
+
+**Produces:** A Record Identity, Current Revision, controlled Finish Reference, scoped Stage Status, Evidence Location and owned Open Items that the fabrication Adapter can receive.
+
 ## 1. Identify the controlled submission
 
 Record one current identity for the package being reviewed.

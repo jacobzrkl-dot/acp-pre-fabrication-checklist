@@ -1,0 +1,2 @@
+record_id,project_area,stage,stage_date,current_revision,panel_identity,batch_or_pack_reference,finish_reference,stage_status,evidence_location,open_item,owner,due_date,next_action
+PROJECT-AREA-001,Example elevation,technical submission,YYYY-MM-DD,Drawing or submission revision,Submitted panel reference,not issued,Controlled finish or sample reference,Example status,Controlled record location,Example open item,Responsible project role,YYYY-MM-DD,Required evidence or decision

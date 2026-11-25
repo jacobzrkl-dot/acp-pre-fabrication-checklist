@@ -1,5 +1,17 @@
 # ACP routing, folding and installation checklist
 
+Use this fabrication-stage checklist after the panel identity, Current Revision and finish direction have been released through the project's controlled process.
+
+## Evidence-chain handoff
+
+This is the fabrication Adapter for the shared [ACP project evidence chain](project-evidence-chain.md).
+
+**Receives:** Record Identity, project area, Current Revision, Panel Identity, Finish Reference and the stated fabrication-release status.
+
+**Preserves:** The submitted product reference, drawing source and unresolved Open Items; a trial result must not overwrite them.
+
+**Produces:** A fabrication Stage Record containing the actual batch or sheet identity, trial-piece observations, recorded setup, first-off disposition, Evidence Location and the next responsible role.
+
 ## 1. Confirm the panel
 
 - [ ] Product code and panel construction are recorded.

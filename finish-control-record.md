@@ -4,6 +4,16 @@ Use this record when a decorative aluminium composite panel (ACP) finish moves f
 
 The purpose is traceability. It helps the project team keep the approved physical sample connected to the panel order and the current drawing revision. It does not approve a wall assembly, fixing design, fire strategy, substrate condition or installation method.
 
+## Evidence-chain handoff
+
+This is the finish-decision Adapter for the shared [ACP project evidence chain](project-evidence-chain.md).
+
+**Receives:** Record Identity, project area, submitted Panel Identity, Current Revision and the labelled physical or controlled Finish Reference.
+
+**Preserves:** The original sample identity, comparison conditions and source wording; later photographs or subjective observations must not replace the controlled reference.
+
+**Produces:** A finish Stage Record that connects the controlled reference to the order, batch or pack identity, scoped Stage Status, Evidence Location and any owned Open Item.
+
 ## 1. Project and decision identity
 
 Record the decision before recording the colour.

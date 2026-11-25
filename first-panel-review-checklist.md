@@ -4,6 +4,16 @@ Use this project-communication checklist after the first aluminium composite pan
 
 The checklist records what was compared and what still needs a decision. It does not approve the substrate, fixing system, installation method, fire performance or structural adequacy. Those decisions remain with the responsible project team and its controlled documents.
 
+## Evidence-chain handoff
+
+This is the first-installed-area Adapter for the shared [ACP project evidence chain](project-evidence-chain.md).
+
+**Receives:** Record Identity, installed location, Panel Identity, pack or panel-group reference, Current Revision, controlled Finish Reference and earlier delivery or fabrication records.
+
+**Preserves:** The earlier stage facts and evidence locations; site appearance must not be used to infer product identity, cause or compliance.
+
+**Produces:** A first-panel Stage Record containing dated observations, labelled photographs, scoped Stage Status, owned Open Items and the next-work-area decision under the project's process.
+
 ## 1. Identify the installed condition
 
 - [ ] Record the elevation, zone or other project location used for the first-panel review.

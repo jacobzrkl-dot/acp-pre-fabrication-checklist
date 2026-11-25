@@ -4,7 +4,13 @@ A practical planning checklist for teams coordinating aluminium composite panel 
 
 It is intended to help a buyer, fabricator, installer and façade designer agree on the information that should be confirmed before panels are cut. It is not a substitute for approved engineering, project drawings or the processing manual for a specific panel system.
 
-## Use the checklist
+## Start with the Project Evidence Chain
+
+The repository now uses one shared [ACP project evidence chain](project-evidence-chain.md). Assign one Record Identity to the project area or panel group, then carry the same Core Record through the relevant Stage Record Adapters below.
+
+Teams that need a spreadsheet-style event log can copy the [CSV Adapter](project-evidence-chain-template.csv). Each row records one project stage and preserves the controlled revision, panel identity, finish reference, status, evidence location and any Open Item.
+
+## Choose a Stage Record Adapter
 
 - Download or copy [`checklist.md`](checklist.md) into the project handover pack.
 - Use [`site-handover-checklist.md`](site-handover-checklist.md) when the packs move from delivery inspection into site storage.
@@ -14,6 +20,8 @@ It is intended to help a buyer, fabricator, installer and façade designer agree
 - Use [`fabrication-flow.svg`](fabrication-flow.svg) in a project discussion or training handout.
 - Confirm every item against the approved drawing revision and the selected panel system.
 - Make and inspect a trial fold from the actual panel batch before releasing production.
+
+Each Adapter remains usable by itself. The shared Interface matters when several teams or project stages need to reconstruct the same evidence later.
 
 ## Full explanatory guide
 

@@ -2,6 +2,16 @@
 
 Use this short checklist after the receiving team has made its delivery record and before protected ACP packs are transferred to the agreed storage area. It is a project-communication aid, not a lifting plan, safety procedure, technical approval or installation release.
 
+## Evidence-chain handoff
+
+This is the delivery-and-storage Adapter for the shared [ACP project evidence chain](project-evidence-chain.md).
+
+**Receives:** Record Identity, delivery reference, Panel Identity, pack or panel-group reference, Current Revision where applicable, Finish Reference and prior condition records.
+
+**Preserves:** Earlier product and finish identities and the distinction between visible observation, cause and responsibility.
+
+**Produces:** A site-handover Stage Record containing the receiving and storage Evidence Location, Stage Status, unresolved differences, responsible role and next action.
+
 ## 1. Keep the pack identifiable
 
 - [ ] The pack or panel group can still be connected to the delivery note, panel schedule or agreed project reference.
