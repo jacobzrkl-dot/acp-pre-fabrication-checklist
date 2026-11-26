@@ -43,4 +43,6 @@ For background on the stage between delivery inspection and site storage, see:
 
 https://www.zjjxacp.com/acp-panel-unloading-checklist-before-site-storage/
 
+If a pack label and delivery paper name different references, keep the affected group identified in the [receiving-discrepancy note](receiving-discrepancy-note.md) before this storage handoff is closed.
+
 For a broader pre-fabrication resource, return to [the main checklist](checklist.md).

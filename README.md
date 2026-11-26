@@ -14,6 +14,7 @@ Teams that need a spreadsheet-style event log can copy the [CSV Adapter](project
 
 - Download or copy [`checklist.md`](checklist.md) into the project handover pack.
 - Use [`site-handover-checklist.md`](site-handover-checklist.md) when the packs move from delivery inspection into site storage.
+- Use [`receiving-discrepancy-note.md`](receiving-discrepancy-note.md) when a pack label and delivery paper disagree; copy its blank record before the affected packs move into the next stage.
 - Use [`first-panel-review-checklist.md`](first-panel-review-checklist.md) after the first ACP panel or first small review area is installed.
 - Use [`finish-control-record.md`](finish-control-record.md) to keep the approved physical finish sample connected to the order, batch, drawing revision and first installed condition.
 - Use [`technical-submittal-traceability-record.md`](technical-submittal-traceability-record.md) to connect the selected panel, physical sample, evidence list, current drawings and fabrication release.
