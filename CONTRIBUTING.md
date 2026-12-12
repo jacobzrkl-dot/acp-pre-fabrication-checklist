@@ -29,4 +29,4 @@ Contributions should make the toolkit easier to use for ACP project coordination
 
 4. Confirm that relative links resolve and that the shared field IDs remain unchanged unless the proposal intentionally updates every Adapter.
 
-By contributing, you confirm that you have the right to submit the material and that it contains no confidential project information.
+By contributing, you confirm that you have the right to submit the material, that it contains no confidential project information, and that your contribution may be distributed under the repository's CC BY 4.0 licence.

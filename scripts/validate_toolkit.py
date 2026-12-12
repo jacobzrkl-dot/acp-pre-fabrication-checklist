@@ -83,10 +83,33 @@ def validate_readme() -> None:
         "(project-evidence-chain-template.csv)",
         "(worked-example.md)",
         "(CONTRIBUTING.md)",
+        "(CHANGELOG.md)",
+        "(LICENSE)",
     )
     for link in required_links:
         if link not in readme:
             fail(f"README is missing the toolkit entry {link}")
+
+    required_release_markers = (
+        "v1.0.0.zip",
+        "releases/latest",
+        "CC-BY-4.0",
+    )
+    missing_markers = [text for text in required_release_markers if text not in readme]
+    if missing_markers:
+        fail("README is missing release or licence markers: " + ", ".join(missing_markers))
+
+
+def validate_license() -> None:
+    license_text = read("LICENSE")
+    required_text = (
+        "Attribution 4.0 International",
+        "Creative Commons Attribution 4.0 International Public License",
+        "Section 3 -- License Conditions.",
+    )
+    missing = [text for text in required_text if text not in license_text]
+    if missing:
+        fail("LICENSE is missing CC BY 4.0 legal text: " + ", ".join(missing))
 
 
 def validate_worked_example() -> None:
@@ -120,6 +143,7 @@ def main() -> int:
     validate_adapters()
     validate_csv_adapter()
     validate_readme()
+    validate_license()
     validate_worked_example()
     validate_relative_markdown_links()
     print(f"OK: validated {len(ADAPTERS)} Stage Record Adapters and the CSV Adapter")

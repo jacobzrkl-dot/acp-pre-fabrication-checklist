@@ -1,6 +1,7 @@
 # ACP Pre-Fabrication Checklist
 
 [![Validate evidence-chain toolkit](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/actions/workflows/validate-toolkit.yml/badge.svg)](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/actions/workflows/validate-toolkit.yml)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A practical planning checklist for teams coordinating aluminium composite panel (ACP) routing, folding and installation before a production run.
 
@@ -17,7 +18,7 @@ It is intended to help a buyer, fabricator, installer and façade designer agree
 | Label or document mismatch | [Receiving-discrepancy note](receiving-discrepancy-note.md) | A bounded hold record with owner and next action |
 | First installed area | [First-panel review checklist](first-panel-review-checklist.md) | Installed-condition observations before repetition |
 
-Download the current toolkit as a [ZIP archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/heads/main.zip), or copy only the Adapter needed for the present project stage.
+Download the stable [v1.0.0 ZIP archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/tags/v1.0.0.zip), use the [latest release](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/releases/latest), or copy only the Adapter needed for the present project stage. The `main` branch may contain later improvements.
 
 ## Start with the Project Evidence Chain
 
@@ -71,6 +72,12 @@ https://www.zjjxacp.com/acp-panel-technical-submittal-checklist/
 
 Corrections and practical improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Contributions must remain vendor-neutral and must not include confidential project records or promotional links.
 
+See [CHANGELOG.md](CHANGELOG.md) for the stable release history.
+
 ## Licence
 
-You may reference or adapt this checklist for a project planning discussion with attribution. Do not represent it as engineering approval for a project.
+Except where otherwise noted, this repository is licensed under the [Creative Commons Attribution 4.0 International licence](LICENSE) (`CC-BY-4.0`).
+
+Recommended attribution: **ACP Pre-Fabrication Checklist contributors, version used, repository URL, CC BY 4.0**. Indicate whether you made changes and retain a link to the licence.
+
+The licence permits reuse; it does not turn a record, adaptation or checklist into engineering approval, certification, project acceptance or an endorsement by the contributors.
