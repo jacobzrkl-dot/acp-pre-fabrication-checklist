@@ -1,14 +1,31 @@
 # ACP Pre-Fabrication Checklist
 
+[![Validate evidence-chain toolkit](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/actions/workflows/validate-toolkit.yml/badge.svg)](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/actions/workflows/validate-toolkit.yml)
+
 A practical planning checklist for teams coordinating aluminium composite panel (ACP) routing, folding and installation before a production run.
 
 It is intended to help a buyer, fabricator, installer and façade designer agree on the information that should be confirmed before panels are cut. It is not a substitute for approved engineering, project drawings or the processing manual for a specific panel system.
+
+## Quick start
+
+| Project moment | Start with | Record produced |
+| --- | --- | --- |
+| Product and evidence review | [Technical-submittal traceability record](technical-submittal-traceability-record.md) | Controlled product, evidence and drawing references |
+| Before routing and folding | [Pre-fabrication checklist](checklist.md) | Trial-fold and fabrication-release questions |
+| Finish selection and ordering | [Finish-control record](finish-control-record.md) | Physical-sample and finish-reference trail |
+| Delivery into storage | [Site-handover checklist](site-handover-checklist.md) | Pack identity and visible-condition record |
+| Label or document mismatch | [Receiving-discrepancy note](receiving-discrepancy-note.md) | A bounded hold record with owner and next action |
+| First installed area | [First-panel review checklist](first-panel-review-checklist.md) | Installed-condition observations before repetition |
+
+Download the current toolkit as a [ZIP archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/heads/main.zip), or copy only the Adapter needed for the present project stage.
 
 ## Start with the Project Evidence Chain
 
 The repository now uses one shared [ACP project evidence chain](project-evidence-chain.md). Assign one Record Identity to the project area or panel group, then carry the same Core Record through the relevant Stage Record Adapters below.
 
 Teams that need a spreadsheet-style event log can copy the [CSV Adapter](project-evidence-chain-template.csv). Each row records one project stage and preserves the controlled revision, panel identity, finish reference, status, evidence location and any Open Item.
+
+Read the [worked hypothetical example](worked-example.md) to see how one Record Identity can continue from technical submission through receiving and first-panel review without overwriting earlier facts.
 
 ## Choose a Stage Record Adapter
 
@@ -49,6 +66,10 @@ https://www.zjjxacp.com/acp-panel-finish-approval-checklist-for-project-teams/
 The technical-submittal traceability record covers the earlier approval-to-release stage. Its supporting explanation is available at:
 
 https://www.zjjxacp.com/acp-panel-technical-submittal-checklist/
+
+## Contributing
+
+Corrections and practical improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Contributions must remain vendor-neutral and must not include confidential project records or promotional links.
 
 ## Licence
 

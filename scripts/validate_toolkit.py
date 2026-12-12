@@ -81,10 +81,24 @@ def validate_readme() -> None:
     required_links = (
         "(project-evidence-chain.md)",
         "(project-evidence-chain-template.csv)",
+        "(worked-example.md)",
+        "(CONTRIBUTING.md)",
     )
     for link in required_links:
         if link not in readme:
             fail(f"README is missing the toolkit entry {link}")
+
+
+def validate_worked_example() -> None:
+    example = read("worked-example.md")
+    required_boundaries = (
+        "This is a fictional training example",
+        "not a real customer",
+        "not engineering approval",
+    )
+    missing = [text for text in required_boundaries if text not in example]
+    if missing:
+        fail("worked example is missing boundaries: " + ", ".join(missing))
 
 
 def validate_relative_markdown_links() -> None:
@@ -106,6 +120,7 @@ def main() -> int:
     validate_adapters()
     validate_csv_adapter()
     validate_readme()
+    validate_worked_example()
     validate_relative_markdown_links()
     print(f"OK: validated {len(ADAPTERS)} Stage Record Adapters and the CSV Adapter")
     return 0
