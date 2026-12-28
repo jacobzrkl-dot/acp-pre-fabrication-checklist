@@ -75,6 +75,25 @@ def validate_csv_adapter() -> None:
     if missing:
         fail("CSV Adapter is missing fields: " + ", ".join(missing))
 
+    with (ROOT / "worked-example.csv").open(encoding="utf-8-sig", newline="") as handle:
+        example = csv.DictReader(handle)
+        if example.fieldnames != header:
+            fail("worked example must use the blank log's column order")
+        stages = list(example)
+    if len(stages) != 4 or any(None in row or not all(row.values()) for row in stages):
+        fail("worked example must contain four complete stage records")
+    if any(row["record_id"] != "EXAMPLE-ACP-EAST-01" for row in stages):
+        fail("worked example must keep the same fictional record ID")
+    if any("P-01" not in row["panel_identity"] or row["finish_reference"] != "S-02" for row in stages):
+        fail("worked example must retain the submitted panel and sample references")
+    receiving = stages[2]
+    if receiving["stage"] != "Receiving discrepancy" or "held" not in receiving["stage_status"]:
+        fail("worked example must preserve the receiving hold")
+    if not all(revision in receiving["current_revision"] for revision in ("F06", "F07")):
+        fail("receiving record must preserve both drawing revisions")
+    if any("PK-03" not in row["panel_identity"] for row in stages[2:]):
+        fail("worked example must carry the affected pack through the first-area review")
+
 
 def validate_readme() -> None:
     readme = read("README.md")
@@ -82,6 +101,8 @@ def validate_readme() -> None:
         "(project-evidence-chain.md)",
         "(project-evidence-chain-template.csv)",
         "(worked-example.md)",
+        "(worked-example.csv)",
+        "(receiving-discrepancy-example.pdf)",
         "(CONTRIBUTING.md)",
         "(CHANGELOG.md)",
         "(LICENSE)",
@@ -91,7 +112,7 @@ def validate_readme() -> None:
             fail(f"README is missing the toolkit entry {link}")
 
     required_release_markers = (
-        "v1.0.0.zip",
+        "v1.1.0.zip",
         "releases/latest",
         "CC-BY-4.0",
     )
@@ -113,6 +134,9 @@ def validate_license() -> None:
 
 
 def validate_worked_example() -> None:
+    report = ROOT / "receiving-discrepancy-example.pdf"
+    if not report.is_file() or not report.read_bytes().startswith(b"%PDF-"):
+        fail("missing or invalid receiving report PDF")
     example = read("worked-example.md")
     required_boundaries = (
         "This is a fictional training example",

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.0 — 2026-12-28
+
+- Added a [four-stage CSV example](worked-example.csv) using the blank event log's column order.
+- Added a [one-page receiving report](receiving-discrepancy-example.pdf) for the fictional PK-03 drawing discrepancy, with evidence, owner and next actions.
+- Linked the worked example and blank receiving note from the README. Added checks for the CSV example and report.
+
 ## v1.0.0 — 2026-12-12
 
 First stable release of the ACP Project Evidence Chain toolkit.

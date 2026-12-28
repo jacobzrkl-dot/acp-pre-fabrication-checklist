@@ -7,6 +7,14 @@ A practical planning checklist for teams coordinating aluminium composite panel 
 
 It is intended to help a buyer, fabricator, installer and façade designer agree on the information that should be confirmed before panels are cut. It is not a substitute for approved engineering, project drawings or the processing manual for a specific panel system.
 
+## Delivery note and drawing disagree
+
+The delivery note for pack PK-03 cites F06, but the project drawing is F07. In this fictional example, the receiving team holds that pack for review and records both revisions. Follow the same panel from submission to first installation in the [four-stage example](worked-example.md).
+
+- [Download the one-page receiving report (PDF)](receiving-discrepancy-example.pdf) to see what the team records and who checks the difference.
+- [Open the four-stage log (CSV)](worked-example.csv) to follow the record ID, evidence, owner and next action for each stage.
+- [Copy the blank receiving note](receiving-discrepancy-note.md) or [download the blank event log](project-evidence-chain-template.csv) for your own project.
+
 ## Quick start
 
 | Project moment | Start with | Record produced |
@@ -18,7 +26,7 @@ It is intended to help a buyer, fabricator, installer and façade designer agree
 | Label or document mismatch | [Receiving-discrepancy note](receiving-discrepancy-note.md) | A bounded hold record with owner and next action |
 | First installed area | [First-panel review checklist](first-panel-review-checklist.md) | Installed-condition observations before repetition |
 
-Download the stable [v1.0.0 ZIP archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/tags/v1.0.0.zip), use the [latest release](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/releases/latest), or copy only the Adapter needed for the present project stage. The `main` branch may contain later improvements.
+Download the [v1.1.0 ZIP archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/tags/v1.1.0.zip) or see the [latest release](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/releases/latest) for individual files. The [v1.0.0 archive](https://github.com/jacobzrkl-dot/acp-pre-fabrication-checklist/archive/refs/tags/v1.0.0.zip) is available for earlier project records.
 
 ## Start with the Project Evidence Chain
 

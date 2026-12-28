@@ -4,6 +4,8 @@ Use this note when a pack label and a delivery note, packing list or panel sched
 
 This is a project-communication template. It is not a report of a Jinxiang shipment, an inspection certificate or permission to install.
 
+For a fictional drawing revision mismatch, see the [one-page report for pack PK-03](receiving-discrepancy-example.pdf) and [the four-stage log](worked-example.csv). The report shows the hold at receipt. The log preserves that entry when the team later records the first installed area.
+
 ## Blank note
 
 | Field | Record |

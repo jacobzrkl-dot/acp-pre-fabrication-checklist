@@ -2,6 +2,8 @@
 
 This is a fictional training example, not a real customer, project, order, inspection or accepted installation. It shows how the same **Record Identity** can preserve earlier facts while each project stage adds its own observations and open items.
 
+[Open the four-stage CSV](worked-example.csv) or [print the one-page receiving report](receiving-discrepancy-example.pdf). The CSV uses the same columns as the blank log. The example gives due dates for the open items but no dates for the stage events, so each `stage_date` reads `not recorded`.
+
 The example does not approve a panel system, fixing design, substrate, fire performance, weatherproofing or code compliance. Replace every example value with controlled project information and the responsible team's decision.
 
 ## Core Record
@@ -46,10 +48,12 @@ The example does not approve a panel system, fixing design, substrate, fire perf
 
 The delivery note refers to drawing revision F06 while the project record identifies F07 as current.
 
+The [receiving report](receiving-discrepancy-example.pdf) shows the evidence to retain, who checks the discrepancy and how to record the decision. Use the [blank receiving note](receiving-discrepancy-note.md) to capture a different case.
+
 | Field | Hypothetical value |
 | --- | --- |
 | Current Revision | F07 in the controlled project record; F06 printed on the delivery note |
-| Panel Identity | Pack reference PK-03; supplier batch reference recorded from the pack label |
+| Panel Identity | Submitted panel P-01; pack PK-03. The example does not specify a supplier batch ID. |
 | Stage Status | Affected pack held for document comparison |
 | Evidence Location | CDE / Receiving / PK-03 / photographs and delivery note |
 | Open Item | Establish whether the printed F06 reference is a document error or indicates different fabrication information |
@@ -64,7 +68,7 @@ The delivery note refers to drawing revision F06 while the project record identi
 | Field | Hypothetical value |
 | --- | --- |
 | Current Revision | F07 |
-| Panel Identity | Pack PK-03 after the discrepancy was resolved through the project process |
+| Panel Identity | Submitted panel P-01; pack PK-03 after the discrepancy was resolved through the project process |
 | Finish Reference | Physical sample S-02 |
 | Stage Status | First-area observations recorded for the responsible team |
 | Evidence Location | CDE / Installation / E-01 / dated photographs |
